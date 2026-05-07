@@ -1,0 +1,107 @@
+{
+  "stats": {
+    "totalBooks": 1247,
+    "soldBooks": 892,
+    "happyReaders": 634
+  },
+  "featuredBooks": [
+    {
+      "title": "Alisher Navoiy: Devoni G'azal",
+      "description": "Ming yillik tarixga ega she'riyat durdonalari",
+      "price": "45 000 so'm",
+      "icon": "📘"
+    },
+    {
+      "title": "Abdulla Qodiriy: O'tkan kunlar",
+      "description": "O'zbek adabiyotining oltin dastoni",
+      "price": "38 000 so'm",
+      "icon": "📗"
+    },
+    {
+      "title": "Anton Chexov: Hikoyalar to'plami",
+      "description": "Hayotni o'zgartirgan hikoyalar",
+      "price": "32 000 so'm",
+      "icon": "📕"
+    },
+    {
+      "title": "Jaloliddin Rumiy: Masnaviy",
+      "description": "Tasavvuf olamining sehrli kaliti",
+      "price": "52 000 so'm",
+      "icon": "📙"
+    }
+  ],
+  "categories": [
+    {
+      "title": "O'zbek adabiyoti",
+      "icon": "📜",
+      "books": [
+        {
+          "title": "Alisher Navoiy: Devoni G'azal",
+          "description": "Ming yillik tarixga ega she'riyat durdonalari",
+          "price": "45 000 so'm",
+          "icon": "📘"
+        },
+        {
+          "title": "Abdulla Qodiriy: O'tkan kunlar",
+          "description": "O'zbek adabiyotining oltin dastoni",
+          "price": "38 000 so'm",
+          "icon": "📗"
+        },
+        {
+          "title": "Cho'lpon: Kecha va kunduz",
+          "description": "Dramatik taqdirlar va sevgi hikoyasi",
+          "price": "42 000 so'm",
+          "icon": "📕"
+        }
+      ]
+    },
+    {
+      "title": "Jahon adabiyoti",
+      "icon": "🌍",
+      "books": [
+        {
+          "title": "Anton Chexov: Hikoyalar to'plami",
+          "description": "Hayotni o'zgartirgan hikoyalar",
+          "price": "32 000 so'm",
+          "icon": "📙"
+        },
+        {
+          "title": "Fyodor Dostoevskiy: Jinoyat va jazo",
+          "description": "Inson ruhiyatining chuqur tahlili",
+          "price": "55 000 so'm",
+          "icon": "📒"
+        },
+        {
+          "title": "Jaloliddin Rumiy: Masnaviy",
+          "description": "Tasavvuf olamining sehrli kaliti",
+          "price": "52 000 so'm",
+          "icon": "📓"
+        }
+      ]
+    },
+    {
+      "title": "Ilm-fan va ma'rifat",
+      "icon": "🔬",
+      "books": [
+        {
+          "title": "Al-Xorazmiy: Matematika asoslari",
+          "description": "Buyuk allomaning ilmiy merosi",
+          "price": "48 000 so'm",
+          "icon": "📔"
+        },
+        {
+          "title": "Ibn Sino: Tib qonunlari",
+          "description": "Tibbiyot sohasidagi durdona asar",
+          "price": "60 000 so'm",
+          "icon": "📘"
+        },
+        {
+          "title": "Beruniy: Hindiston qomusi",
+          "description": "Sharq va G'arb ilmining uyg'unligi",
+          "price": "50 000 so'm",
+          "icon": "📗"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyurtma - Taffakur markazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="fruits-container" id="fruitsContainer"></div>
+
+    <nav class="main-nav">
+        <div class="nav-brand">✨ Taffakur markazi</div>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+            <li><a href="catalog.html" class="nav-link">Katalog</a></li>
+            <li><a href="order.html" class="nav-link active">Buyurtma</a></li>
+            <li><a href="about.html" class="nav-link">Biz haqimizda</a></li>
+        </ul>
+    </nav>
+
+    <header class="fairy-header">
+        <h1 class="main-title">📝 Buyurtma berish</h1>
+        <p class="subtitle">"Sehrli kitoblar sizning uyigacha yetkaziladi..."</p>
+    </header>
+
+    <section class="order-section">
+        <div class="story-book" style="max-width: 700px; margin: 40px auto;">
+            <p class="fairy-text" style="text-align: center; text-indent: 0;">
+                Quyidagi sehrli varaqni to'ldiring va orzuingizdagi kitob sizga yetib kelishi uchun ariza qoldiring!
+            </p>
+        </div>
+
+        <form class="order-form" id="orderForm">
+            <div class="form-group">
+                <label class="form-label">👤 Ismingiz:</label>
+                <input type="text" class="form-input" id="customerName" required placeholder="Ism va familiyangiz">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">📱 Telefon raqamingiz:</label>
+                <input type="tel" class="form-input" id="customerPhone" required placeholder="+998 90 123 45 67">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">📍 Manzilingiz:</label>
+                <textarea class="form-input form-textarea" id="customerAddress" required placeholder="Shahar, tuman, ko'cha, uy raqami"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">📚 Kitob nomi:</label>
+                <input type="text" class="form-input" id="bookName" required placeholder="Buyurtma qilmoqchi bo'lgan kitob nomini yozing">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">🔢 Miqdori:</label>
+                <input type="number" class="form-input" id="bookQuantity" min="1" value="1" required>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">💬 Qo'shimcha izoh:</label>
+                <textarea class="form-input form-textarea" id="customerNote" placeholder="Qo'shimcha ma'lumotlar (ixtiyoriy)"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">✨ Buyurtma berish ✨</button>
+        </form>
+
+        <div class="success-message" id="successMessage">
+            <p>🎉 Buyurtmangiz qabul qilindi! Tez orada siz bilan bog'lanamiz.</p>
+        </div>
+    </section>
+
+    <footer class="fairy-footer">
+        <p>🌙 "Taffakur markazi" - Ilm nuri, bilim ziyosi 🌙</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('successMessage').style.display = 'block';
+            this.style.display = 'none';
+            setTimeout(() => {
+                this.reset();
+                this.style.display = 'block';
+                document.getElementById('successMessage').style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog - Taffakur markazi</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="fruits-container" id="fruitsContainer"></div>
+
+    <nav class="main-nav">
+        <div class="nav-brand">✨ Taffakur markazi</div>
+        <ul class="nav-menu">
+            <li><a href="{% url 'index' %}" class="nav-link">Bosh sahifa</a></li>
+            <li><a href="{% url 'catalog' %}" class="nav-link active">Katalog</a></li>
+            <li><a href="{% url 'order' %}" class="nav-link">Buyurtma</a></li>
+            <li><a href="{% url 'about' %}" class="nav-link">Biz haqimizda</a></li>
+        </ul>
+    </nav>
+
+    <header class="fairy-header">
+        <h1 class="main-title">📚 Kitoblar katalogi</h1>
+        <p class="subtitle">"Ilm izlagan olamni ziyo qilar..."</p>
+    </header>
+
+    <section class="catalog-section">
+        {% for category in data.categories %}
+        <div class="category">
+            <h2 class="category-title">{{ category.icon }} {{ category.title }}</h2>
+            <div class="books-grid">
+                {% for book in category.books %}
+                <div class="book-card">
+                    <div class="book-cover">{{ book.icon }}</div>
+                    <h3>{{ book.title }}</h3>
+                    <p class="book-desc">{{ book.description }}</p>
+                    <span class="book-price">{{ book.price }}</span>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+    </section>
+
+    <footer class="fairy-footer">
+        <p>🌙 "Taffakur markazi" - Ilm nuri, bilim ziyosi 🌙</p>
+    </footer>
+
+    <script src="{% static 'script.js' %}"></script>
+</body>
+</html>
